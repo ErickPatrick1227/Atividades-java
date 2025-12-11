@@ -1,4 +1,4 @@
-package HerancaPolimor;
+package HerancaPolimor.Atividade1;
 
 public class Vendedor extends Pessoa{
     private int quantidaVendas;

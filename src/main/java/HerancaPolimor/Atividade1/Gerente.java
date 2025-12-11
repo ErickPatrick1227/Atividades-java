@@ -1,4 +1,4 @@
-package HerancaPolimor;
+package HerancaPolimor.Atividade1;
 
 public class Gerente extends Pessoa {
     public Gerente(String email, String nome, String senha) {

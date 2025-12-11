@@ -1,4 +1,4 @@
-package HerancaPolimor;
+package HerancaPolimor.Atividade1;
 
 public class Pessoa {
     private String nome;

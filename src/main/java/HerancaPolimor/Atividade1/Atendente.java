@@ -1,4 +1,4 @@
-package HerancaPolimor;
+package HerancaPolimor.Atividade1;
 
 public class Atendente extends Pessoa{
     private double valorCaixa;

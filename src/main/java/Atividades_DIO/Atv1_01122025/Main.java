@@ -1,4 +1,4 @@
-package Atividades_DIO.Atv1_01122005;
+package Atividades_DIO.Atv1_01122025;
 
 import java.util.Scanner;
 
